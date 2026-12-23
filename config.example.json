@@ -1,0 +1,16 @@
+{
+  "base_url": "",
+  "api_key": "",
+  "model": "",
+  "timeout_seconds": 40,
+  "chat_template_kwargs": {
+    "enable_thinking": false
+  },
+  "speech": {
+    "stt_enabled": true,
+    "tts_enabled": true,
+    "stt_dir": "models/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-int8-2024-07-17",
+    "tts_dir": "models/kokoro-int8-multi-lang-v1_1",
+    "tts_speaker": 3
+  }
+}
